@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Secreto del Bosque de los Susurros</title>
+  <style>
+    :root {
+      --bg: #121814;
+      --card: #1b2420;
+      --ink: #f3efe4;
+      --muted: #c9c2b2;
+      --gold: #e4c36a;
+      --line: #314038;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", serif;
+      line-height: 1.55;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 28px 18px 72px; }
+    .kicker {
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-family: system-ui, sans-serif;
+      font-size: 12px;
+      margin: 0 0 8px;
+    }
+    h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.05; margin: 0 0 10px; font-weight: 500; }
+    h2 { font-size: 26px; margin: 0 0 10px; font-weight: 500; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .lead { font-size: 18px; color: var(--ink); }
+    img { width: 100%; display: block; border-radius: 14px; }
+    figure { margin: 18px 0 8px; }
+    figcaption {
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      color: #9eaa9f;
+      margin-top: 8px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      margin-top: 22px;
+    }
+    .read {
+      border-left: 3px solid var(--gold);
+      padding: 4px 0 4px 14px;
+      color: var(--ink);
+      font-style: italic;
+    }
+    .ask {
+      display: inline-block;
+      background: #0e1411;
+      color: var(--gold);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-family: system-ui, sans-serif;
+      font-weight: 700;
+      margin: 6px 0 12px;
+    }
+    ul { margin: 0 0 8px; padding-left: 18px; color: var(--muted); }
+    li { margin: 6px 0; }
+    .choice {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 1fr 1fr;
+    }
+    .choice article {
+      background: #141c18;
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .choice h3 { margin: 0 0 8px; font-size: 18px; color: var(--gold); font-weight: 500; }
+    .rules { font-family: system-ui, sans-serif; font-size: 15px; }
+    @media (max-width: 700px) {
+      .choice { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="kicker">Aventura familiar · 4 a 10 años</p>
+    <h1>El Secreto del Bosque de los Susurros</h1>
+    <p class="lead">La luz del bosque se está apagando. Al final no espera un animal perdido: espera Gruño, un goblin que come los frutos del Gran Árbol. Los niños pueden enfrentarlo o descubrir por qué lo hace, y salvarlo.</p>
+
+    <section class="rules">
+      <h2>Cómo jugar</h2>
+      <p>El adulto narra. El niño es el héroe y decide. No hay respuesta incorrecta.</p>
+      <p>Cuando intente algo difícil, elige Fuerte, Listo o Gentil, tira un dado de 6 y suma sus puntos. Con 5 o más, lo logra. Si falla, la historia sigue: aparece otra oportunidad.</p>
+      <p>La pregunta del máster, durante toda la aventura: <strong>«¿Qué hace tu héroe?»</strong></p>
+    </section>
+
+    <section>
+      <p class="kicker">Prólogo</p>
+      <h2>El bosque se queda a oscuras</h2>
+      <figure>
+        <img src="gran-arbol.jpg" alt="El Gran Árbol con frutos que brillan como faroles">
+        <figcaption>El Gran Árbol. Sus frutos iluminan el bosque por la noche.</figcaption>
+      </figure>
+      <p class="read">Lejos, el Bosque de los Susurros guarda un árbol enorme. Sus frutos brillan como faroles y, sin ellos, la noche se come el camino. Cada noche faltan más frutos. Los animales ya no se atreven a cruzar el claro.</p>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 1</p>
+      <h2>Huellas que salen de la ciudad</h2>
+      <figure>
+        <img src="huellas-ciudad.jpg" alt="Huellas de goblin y cáscaras brillantes saliendo por la puerta de la ciudad">
+        <figcaption>Las huellas salen de la ciudad. No son de un animal del bosque: tienen garras.</figcaption>
+      </figure>
+      <p class="read">Al salir por la puerta de la ciudad, el barro guarda un rastro. Huellas pequeñas, con tres garras, y cáscaras de fruto que todavía brillan un poco. El rastro no entra en la ciudad. Sale de ella, hacia el bosque.</p>
+      <div class="ask">«¿Qué hace tu héroe con estas huellas?»</div>
+      <ul>
+        <li><strong>Listo:</strong> seguir el rastro sin perderlo en la oscuridad.</li>
+        <li><strong>Gentil:</strong> preguntar al guarda de la puerta qué vio anoche.</li>
+        <li><strong>Fuerte:</strong> apartar las zarzas que tapan el camino.</li>
+      </ul>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 2</p>
+      <h2>Doña Luna pide ayuda</h2>
+      <figure>
+        <img src="dona-luna.jpg" alt="Doña Luna, la lechuza con gafas, posada en una rama">
+        <figcaption>Doña Luna. Sabe leer rastros, pero no puede seguirlos sola de noche.</figcaption>
+      </figure>
+      <p class="read">Una lechuza con gafas redondas se posa delante del héroe. «Soy Doña Luna. Esas huellas no son de Pipo. Pipo es pequeño y tiene miedo. Quien se lleva la luz camina con garras. ¿Me ayudas a seguirlas?»</p>
+      <div class="ask">«¿Cómo es tu héroe? ¿Qué lleva en la mochila?»</div>
+      <p>Doña Luna puede contar un secreto si el héroe es gentil: «A veces oigo un crujido junto al Gran Árbol, y no es el viento.»</p>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 3</p>
+      <h2>Rastros hacia el Gran Árbol</h2>
+      <figure>
+        <img src="rastros-arbol.jpg" alt="Sendero del bosque con huellas de goblin que llevan al Gran Árbol">
+        <figcaption>El rastro sale del Bosque de los Susurros y apunta al Gran Árbol.</figcaption>
+      </figure>
+      <p class="read">Dentro del bosque, las hojas susurran. En el suelo siguen las mismas huellas con garras, ahora mezcladas con cáscaras brillantes. El camino deja atrás los árboles altos y se dirige al claro donde brilla el Gran Árbol.</p>
+      <div class="ask">«¿El héroe sigue el rastro o busca otro camino?»</div>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 4</p>
+      <h2>El puente roto</h2>
+      <figure>
+        <img src="puente.jpg" alt="Puente roto entre árboles grandes, con ideas para cruzar: tirolina, cortar madera, piedras y tronco">
+        <figcaption>Ideas en la imagen: tirolina, cortar madera, piedras y tronco. El niño puede inventar otra.</figcaption>
+      </figure>
+      <p class="read">El arroyo corta el camino. El puente de madera está roto por la mitad. Al otro lado, algo se mueve entre los arbustos.</p>
+      <div class="ask">«¿Cómo va a cruzar tu héroe?»</div>
+      <ul>
+        <li><strong>Tirolina:</strong> atar una cuerda entre los dos árboles grandes y cruzar por encima.</li>
+        <li><strong>Cortar madera:</strong> cortar un tronco y hacer una tabla nueva.</li>
+        <li><strong>Piedras:</strong> saltar por las piedras, en orden, sin mirar el agua.</li>
+        <li><strong>Tronco:</strong> empujar el tronco caído hasta que una las dos orillas.</li>
+      </ul>
+      <p>Si el dado falla: el héroe se moja hasta la rodilla, se ríe, y ve una piedra firme para intentarlo otra vez.</p>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 5</p>
+      <h2>Pipo tiene miedo</h2>
+      <figure>
+        <img src="pipo.jpg" alt="Pipo, el erizo luminoso, escondido y asustado junto a un fruto brillante">
+        <figcaption>Pipo no está robando. Está escondido. Alguien más grande lo asustó.</figcaption>
+      </figure>
+      <p class="read">Detrás de un arbusto hay un brillo que tiembla. Es Pipo, un erizo pequeño, con las púas apagándose del susto. «No fui yo… él tiene garras. Se llevó los frutos. Yo solo me escondí.»</p>
+      <div class="ask">«¿Qué le dice tu héroe a Pipo?»</div>
+      <ul>
+        <li>Si el niño quiere acusar a Pipo, no discutas. Pregunta: «¿Por qué crees que está temblando?»</li>
+        <li><strong>Gentil:</strong> calmarlo. Pipo señala el claro del Gran Árbol.</li>
+        <li><strong>Listo:</strong> mirar el suelo. Junto a Pipo hay una huella con garras, más grande que la suya.</li>
+      </ul>
+    </section>
+
+    <section>
+      <p class="kicker">Escena 6 · el final</p>
+      <h2>Gruño, el que come la luz</h2>
+      <figure>
+        <img src="goblin.jpg" alt="Gruño, un goblin, comiendo frutos brillantes junto a un saco robado">
+        <figcaption>Gruño come los frutos del Gran Árbol. El bosque se apaga por su culpa, y también porque tiene hambre.</figcaption>
+      </figure>
+      <p class="read">En las raíces del Gran Árbol está Gruño, un goblin de orejas largas y capa rota. Mastica un fruto brillante y el jugo le ilumina la cara. A su lado hay un saco lleno. «Esta luz es mía», gruñe. «En mi cueva no hay sol.»</p>
+      <div class="ask">«¿Tu héroe lucha, o intenta salvarlo?»</div>
+      <div class="choice">
+        <article>
+          <h3>Luchar</h3>
+          <p>El niño puede querer detenerlo. Acepta la idea: un empujón, un grito valiente, una red hecha con lianas. Gruño no es un monstruo de pesadilla: se asusta, suelta el saco y huye hacia su cueva. Los frutos vuelven al árbol.</p>
+        </article>
+        <article>
+          <h3>Salvar</h3>
+          <p>Si el niño mira mejor, Gruño tiembla de frío y el saco no es solo codicia: en la cueva hay otro goblin pequeño, esperando luz. El héroe puede devolver casi todos los frutos y dejarle uno, o invitarlo a cuidar el árbol a cambio de calor.</p>
+        </article>
+      </div>
+      <p>Las dos decisiones pueden devolver la luz. Pregunta al final: «¿Por qué elegiste luchar, o por qué elegiste salvar?» No hay un final malo si el bosque vuelve a brillar y Pipo deja de tener miedo.</p>
+      <p class="read">Antes de irse, Pipo se acerca y susurra: «Gracias. Pero en el Lago de las Estrellas también falta una luz. ¿Volverás?»</p>
+    </section>
+  </main>
+</body>
+</html>
